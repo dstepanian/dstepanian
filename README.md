@@ -7,19 +7,19 @@ My usual stack is **Node.js**, **Express**, **React** and **MongoDB**. I design 
 ## Selected projects
 
 <p>
-  <img align="left" width="42" height="48" src="assets/stonecalc.svg" alt="">
+  <a href="https://github.com/dstepanian/stonecalc-repo"><img align="left" width="48" height="48" src="assets/stonecalc.svg" alt="StoneCalc repository"></a>
   <strong><a href="https://github.com/dstepanian/stonecalc-repo">StoneCalc</a></strong><br>
   Estimate the volume and weight of stone blocks and cylinders.
 </p>
 
 <p>
-  <img align="left" width="42" height="48" src="assets/landrop.svg" alt="">
+  <a href="https://github.com/dstepanian/landrop"><img align="left" width="48" height="48" src="assets/landrop.svg" alt="LanDrop repository"></a>
   <strong><a href="https://github.com/dstepanian/landrop">LanDrop</a></strong><br>
   Send files from Windows to a browser on the same network.
 </p>
 
 <p>
-  <img align="left" width="42" height="48" src="assets/zroaix.svg" alt="">
+  <a href="https://github.com/dstepanian/ZroAIX"><img align="left" width="48" height="48" src="assets/zroaix.svg" alt="ZroAIX repository"></a>
   <strong><a href="https://github.com/dstepanian/ZroAIX">ZroAIX</a></strong><br>
   Get a twice-daily digest of AI news in Armenian on Telegram.
 </p>
