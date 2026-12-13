@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+  <title>LanDrop</title>
+  <defs>
+    <linearGradient id="bg" x2=".5" y2="1">
+      <stop stop-color="#113346"/><stop offset="1" stop-color="#22677b"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="25" fill="url(#bg)"/>
+  <path fill="none" stroke="#6ec3d1" stroke-width="3" d="M13 64q43 52 86 0M25 58q31 39 62 0" opacity=".6"/>
+    <path fill="#80d9e0" d="m15 43 82-23-36 74-15-34Z"/>
+    <path fill="#e3fcf5" d="m15 43 82-23-51 40Z"/>
+    <path fill="#3887a5" d="m97 20-51 40 3 22 10-16Z"/>
+    <path fill="#a9edf0" d="M97 20 54 64l7 30Z"/>
+    <path fill="#ffa975" d="m29 22 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+  <title>StoneCalc</title>
+  <defs>
+    <linearGradient id="bg" x2=".5" y2="1">
+      <stop stop-color="#542d3b"/><stop offset="1" stop-color="#aa5448"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="25" fill="url(#bg)"/>
+  <path fill="#ffc487" d="m16 37 43-22 38 20-42 23Z"/>
+    <path fill="#ef8f58" d="m16 37 39 21v41L16 76Z"/>
+    <path fill="#a8463e" d="M55 58 97 35v41L55 99Z"/>
+    <path fill="#ffdfac" d="M16 37 59 15 82 27 66 24 36 41 48 43 39 45Z"/>
+    <path fill="#d06949" d="m16 54 15 9 5-2 19 11v13L36 68 30 69 16 60Z"/>
+    <path fill="#c55a44" d="m55 72 25-15 17-6v5L81 61 55 85Z"/>
+    <path fill="none" stroke="#ffdda1" stroke-width="3" d="m55 98 42-22V35L55 58 16 37M55 58v40"/>
+    <path fill="none" stroke="#ffce95" stroke-width="3" d="m67 88v-7m10 1v-6m10 1v-7"/>
+</svg>
