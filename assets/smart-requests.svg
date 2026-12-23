@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+  <title>SMART Help</title>
+  <defs>
+    <linearGradient id="bg" x2=".5" y2="1">
+      <stop stop-color="#33294f"/><stop offset="1" stop-color="#75538a"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="25" fill="url(#bg)"/>
+  <path fill="#b790c4" d="M30 18h60v68H30Z"/>
+  <path fill="#fff0dc" d="M20 26h60v68H20Z"/>
+  <path fill="none" stroke="#75538a" stroke-width="5" d="M31 42h30M31 55h38M31 68h20"/>
+  <circle cx="77" cy="78" r="23" fill="#33294f"/>
+  <circle cx="77" cy="78" r="18" fill="#ffc37c"/>
+  <path fill="none" stroke="#33294f" stroke-width="5" d="m68 78 7 7 12-14"/>
+</svg>

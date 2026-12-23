@@ -7,6 +7,24 @@ My usual stack is **Node.js**, **Express**, **React** and **MongoDB**. I design 
 ## Selected projects
 
 <p>
+  <img align="left" width="48" height="48" src="assets/smart-requests.svg" alt="SMART Help">
+  <strong>SMART Help</strong> · private<br>
+  Send IT and LMS requests at COAF and follow them with email updates.
+</p>
+
+<p>
+  <img align="left" width="48" height="48" src="assets/smart-network-monitor.svg" alt="SMART Network Monitor">
+  <strong>SMART Network Monitor</strong> · private<br>
+  See which campus devices are online, with floor plans and uptime reports.
+</p>
+
+<p>
+  <a href="https://github.com/dstepanian/layout-fixer"><img align="left" width="48" height="48" src="assets/layout-fixer.svg" alt="LayoutFixer repository"></a>
+  <strong><a href="https://github.com/dstepanian/layout-fixer">LayoutFixer</a></strong><br>
+  Fix text typed in the wrong keyboard language by tapping Ctrl twice.
+</p>
+
+<p>
   <a href="https://github.com/dstepanian/stonecalc-repo"><img align="left" width="48" height="48" src="assets/stonecalc.svg" alt="StoneCalc repository"></a>
   <strong><a href="https://github.com/dstepanian/stonecalc-repo">StoneCalc</a></strong><br>
   Estimate the volume and weight of stone blocks and cylinders.

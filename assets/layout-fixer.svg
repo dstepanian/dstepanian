@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+  <title>LayoutFixer</title>
+  <defs>
+    <linearGradient id="bg" x2=".5" y2="1">
+      <stop stop-color="#4a3420"/><stop offset="1" stop-color="#a8752f"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="25" fill="url(#bg)"/>
+  <path fill="#d99a4e" d="M16 30q0-8 8-8h64q8 0 8 8v54q0 8-8 8H24q-8 0-8-8Z"/>
+  <rect x="23" y="18" width="66" height="60" rx="8" fill="#fff0cf"/>
+  <path fill="none" stroke="#4a3420" stroke-width="6" d="M34 38h40M64 27l11 11-11 11"/>
+  <path fill="none" stroke="#c4582f" stroke-width="6" d="M78 59H38M48 48 37 59l11 11"/>
+</svg>
