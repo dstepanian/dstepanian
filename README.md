@@ -25,21 +25,15 @@ My usual stack is **Node.js**, **Express**, **React** and **MongoDB**. I design 
 </p>
 
 <p>
-  <a href="https://github.com/dstepanian/stonecalc-repo"><img align="left" width="48" height="48" src="assets/stonecalc.svg" alt="StoneCalc repository"></a>
-  <strong><a href="https://github.com/dstepanian/stonecalc-repo">StoneCalc</a></strong><br>
-  Estimate the volume and weight of stone blocks and cylinders.
+  <a href="https://campus.zromek.de"><img align="left" width="48" height="48" src="assets/zromek-campus.svg" alt="Zromek Campus"></a>
+  <strong><a href="https://campus.zromek.de">Zromek Campus</a></strong><br>
+  Learn Python, physics, math and Arduino in Armenian, with lessons, games and chat.
 </p>
 
 <p>
-  <a href="https://github.com/dstepanian/landrop"><img align="left" width="48" height="48" src="assets/landrop.svg" alt="LanDrop repository"></a>
-  <strong><a href="https://github.com/dstepanian/landrop">LanDrop</a></strong><br>
-  Send files from Windows to a browser on the same network.
-</p>
-
-<p>
-  <a href="https://github.com/dstepanian/ZroAIX"><img align="left" width="48" height="48" src="assets/zroaix.svg" alt="ZroAIX repository"></a>
-  <strong><a href="https://github.com/dstepanian/ZroAIX">ZroAIX</a></strong><br>
-  Get a twice-daily digest of AI news in Armenian on Telegram.
+  <a href="https://github.com/dstepanian/timetable-for-smart"><img align="left" width="48" height="48" src="assets/timetable-for-smart.svg" alt="Timetable for SMART"></a>
+  <strong><a href="https://github.com/dstepanian/timetable-for-smart">Timetable for SMART</a></strong><br>
+  See the week's room timetable, book free rooms and move lessons.
 </p>
 
 <details>

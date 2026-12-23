@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+  <title>Timetable for SMART</title>
+  <defs>
+    <linearGradient id="bg" x2=".5" y2="1">
+      <stop stop-color="#17392f"/><stop offset="1" stop-color="#3a7a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="25" fill="url(#bg)"/>
+  <rect x="16" y="20" width="80" height="76" rx="8" fill="#fff3dc"/>
+  <path fill="#ffa975" d="M16 38V28q0-8 8-8h64q8 0 8 8v10Z"/>
+  <path stroke="#17392f" stroke-width="6" stroke-linecap="round" d="M36 14v12M76 14v12"/>
+  <rect x="24" y="45" width="18" height="11" rx="2" fill="#8fc7b0"/>
+  <rect x="47" y="45" width="41" height="11" rx="2" fill="#ef8f58"/>
+  <rect x="24" y="61" width="41" height="11" rx="2" fill="#3f8a72"/>
+  <rect x="70" y="61" width="18" height="11" rx="2" fill="#8fc7b0"/>
+  <rect x="24" y="77" width="18" height="11" rx="2" fill="#ffc37c"/>
+  <rect x="47" y="77" width="18" height="11" rx="2" fill="#8fc7b0"/>
+  <rect x="70" y="77" width="18" height="11" rx="2" fill="#3f8a72"/>
+</svg>
