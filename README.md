@@ -50,4 +50,4 @@ My usual stack is **Node.js**, **Express**, **React** and **MongoDB**. I design 
 
 ---
 
-[LinkedIn](https://linkedin.com/in/dstepanian) &nbsp;·&nbsp; [Instagram](https://instagram.com/st3panian) &nbsp;·&nbsp; [X](https://x.com/davidstepanyan)
+[zromek.de](https://www.zromek.de) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/dstepanian) &nbsp;·&nbsp; [Instagram](https://instagram.com/st3panian) &nbsp;·&nbsp; [X](https://x.com/davidstepanyan)
